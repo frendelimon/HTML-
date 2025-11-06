@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>MY SAYT! PRIVET GLEB!</title>
+	<link rel="shortcut icon" href="https://upload.wikimedia.org/wikipedia/uk/thumb/0/01/Brawl_Stars_Transparent_Background.png/250px-Brawl_Stars_Transparent_Background.png">
+	<link rel="stylesheet" type="text/css" href="ndex.css">
+</head>
+<body>
+   <ul>
+		 <li><a href="https://www.google.com.ua/">Google</a></li>
+		 <li><a href="https://www.youtube.com/">YouTube</a></li>
+		 <li><a href="https://mail.google.com/">Gmail</a></li>
+		 <li><a href="https://drive.google.com/">G disk</a></li>
+		 <li><a href="https://translate.google.com.ua/?hl=uk&tab=iT">Gtraslet</a></li>
+	</ul>
+</body>
+</html>
